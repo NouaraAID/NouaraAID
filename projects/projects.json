@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rhizosphere-microbiome",
+    "category": "01 Research",
+    "status": "completed",
+    "title": ["Plant Rhizosphere", "Microbiome Analysis"],
+    "line": "M2 internship, US2B, Nantes Université",
+    "motif": "rhizosphere"
+  },
+  {
+    "id": "kmer-association",
+    "category": "01 Research",
+    "status": "completed",
+    "title": ["k-mer-Based Genomic", "Association Analysis"],
+    "line": "M1 internship, Institut du Thorax",
+    "motif": "kmer"
+  },
+  {
+    "id": "skin-microbiome",
+    "category": "02 Independent",
+    "status": "planned",
+    "title": ["Skin Microbiome", "& Inflammation"],
+    "line": "Public data, dataset to be selected",
+    "motif": "skin"
+  },
+  {
+    "id": "gut-microbiome",
+    "category": "02 Independent",
+    "status": "planned",
+    "title": ["Gut Microbiome", "& Metabolic Health"],
+    "line": "Public data, dataset to be selected",
+    "motif": "gut"
+  },
+  {
+    "id": "bioagent",
+    "category": "03 Software",
+    "status": "ongoing",
+    "title": ["BioAgent: AI-Assisted", "Bioinformatics Analysis"],
+    "line": "Design stage, no released code yet",
+    "motif": "agent"
+  }
+]
