@@ -16,9 +16,9 @@ I am an early-career bioinformatician. I analyse sequencing data to study microb
 
 **Bioinformatician** graduate from **Nantes Université**, passionate about applying computational methods to biological and biomedical research.
 
-     **Research Interests**: Computational biology, bioinformatics, multi-omics & data science.
+- **Research Interests**: Computational biology, bioinformatics, multi-omics & data science.
 
-     **Goal**: Building reproducible analytical workflows and computational tools to explore complex biological data.
+- **Goal**: Building reproducible analytical workflows and computational tools to explore complex biological data.
 
 ## Technical toolbox
 
