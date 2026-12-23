@@ -14,7 +14,7 @@ I am an early-career bioinformatician. I analyse sequencing data to study microb
 
 ## About me
 
-I'm a **Bioinformatician** holding a Master's degree in Bioinformatics from **Nantes Université**, passionate about applying computational methods to biological and biomedical research.
+**Bioinformatician** graduate from **Nantes Université**, passionate about applying computational methods to biological and biomedical research.
 
  **Research Interests**: Computational biology, bioinformatics, multi-omics & data science.
 
