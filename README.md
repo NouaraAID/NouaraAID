@@ -110,12 +110,6 @@ A place for small, reproducible exercises: NGS data exploration, statistical ana
 
 Beyond my internships, I would like to work on host–microbiome interactions, particularly the gut microbiome and nutrition, and the skin microbiome in acne and inflammation.
 
-## GitHub activity
-
-<p>
-  <img src="profile/top-langs.svg" width="410" alt="Programming languages used in my public repositories">
-  <img src="profile/stats.svg" width="410" alt="Summary of my public GitHub activity">
-</p>
 
 ## Contact
 
