@@ -3,7 +3,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-  <img src="assets/banner.svg" width="100%" alt="Nouara Aid. Bioinformatician, Computational Biology, Genomics and Metagenomics. The banner is a genome browser view with a DNA sequence, its coverage, and aligned short and long reads.">
+  <img src="assets/banner.svg" width="100%" alt="Nouara Aid. Bioinformatics & Computational Biology. The banner is a genome browser view with a DNA sequence, its coverage, and aligned short and long reads.">
 </picture>
 </p>
 
