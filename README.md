@@ -30,7 +30,7 @@ I am an early-career bioinformatician. I analyse sequencing data to study microb
 | Metagenomics | [`Kraken2`](https://github.com/DerrickWood/kraken2) [`Bracken`](https://github.com/jenniferlu717/Bracken) [`Simka`](https://github.com/GATB/simka) |
 | Human genomics | [`kGWASflow`](https://github.com/akcorut/kGWASflow) [`Samtools`](https://github.com/samtools/samtools) [`BCFtools`](https://github.com/samtools/bcftools) |
 | Workflows and computing | [`Snakemake`](https://github.com/snakemake/snakemake) `Linux` `HPC` `SLURM` |
-| Sequencing data | `Illumina` `PacBio HiFi` (first exposure) |
+| Sequencing data | `Illumina` `PacBio HiFi` |
 
 **Methods I have applied**
 
