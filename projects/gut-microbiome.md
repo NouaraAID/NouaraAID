@@ -19,11 +19,3 @@ How do the composition and functions of the gut microbiome relate to nutrition a
 | Workflow | Snakemake or Nextflow, with pinned software versions |
 | My contribution | Whole project, from question to report |
 | Repository | Will be linked here once it can be run |
-
-## Before I start
-
-- [ ] Write one main question and one main hypothesis
-- [ ] Choose a public dataset and check its terms of use and metadata
-- [ ] Identify the unit of replication and the possible confounders
-- [ ] Write down the statistical design
-- [ ] Create the repository from my project template
